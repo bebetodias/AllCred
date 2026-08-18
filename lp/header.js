@@ -45,11 +45,7 @@ class HeaderNav extends HTMLElement {
 		this.innerHTML = `
 			<header>
 				<a class="logo" href="#"><img src="./assets/images/logo_allcred_branco.png" alt=""></a>
-				<nav>
-					<ul class="nav" role="navigation" aria-label="Menu principal">
-						${mainmenu}
-					</ul>
-				</nav>
+				
 				<div class="header-cta">
 					<a href="https://wa.me//5516981921371?text=Quero%20saber%20mais" class="btn btn-green" target="_blank" rel="noopener noreferrer">
 						<svg width="15" height="15" viewBox="0 0 24 24" fill="white" aria-hidden="true">
